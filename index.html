@@ -3,8 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/png" href="https://assets.dpdhl-brands.com/guides/dhl/guides/design-basics/logo-and-claim/logo/versions-01.png">
-<title>DHL PDF Merger with Drag & Drop Sorting</title>
+<title>PDF Merger with Drag & Drop Sorting</title>
 <script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
 <style>
 
@@ -28,25 +27,6 @@
 
     }
 
-    #logo-placeholder {
-
-      width: 369px;
-
-      height: 150px;
-
-      margin-bottom: 20px;
-
-      display: flex;
-
-      align-items: center;
-
-      justify-content: center;
-
-      color: #555;
-
-      border-radius: 5px;
-
-    }
 
     #drop-area, #file-list {
 
@@ -124,9 +104,9 @@
 
       padding: 5px 10px;
 
-      background-color: #FFCC00;
+      background-color: #2563eb;
 
-      color: black;
+      color: white;
 
       border: none;
 
@@ -140,7 +120,7 @@
 
     button:hover {
 
-      background-color: #BA8E23;
+      background-color: #1d4ed8;
 
     }
 
@@ -200,16 +180,7 @@
 </style>
 </head>
 <body>
-<div id="logo-placeholder">
-<a href="https://asml.sharepoint.com/sites/GMF-MS-LO-DHL-Shipping-5L-Group" target="_blank">
-<img src="https://cdn.worldvectorlogo.com/logos/dhl-3.svg"
-
-           alt="DHL Logo"
-
-           style="max-width:100%; max-height:100%; object-fit:contain;">
-</a>
-</div>
-<h2>PDF Merger for consolidations</h2>
+<h2>PDF Merger</h2>
 <div id="drop-area">
 <p>Drag and drop PDF files here</p>
 <input type="file" id="fileElem" multiple accept="application/pdf" style="display:none">
@@ -217,10 +188,10 @@
 </div>
 <div id="file-list"></div>
 <p>Filename:</p>
-<input type="text" id="outputFilename" placeholder="Enter merged file name" value="DN Consolidation">
+<input type="text" id="outputFilename" placeholder="Enter merged file name" value="Merged PDF">
 <div>
 <button id="merge-btn">Merge PDFs</button>
-<button id="remove-all-btn" style="background-color: #D40511; color:white;">Remove All</button>
+<button id="remove-all-btn" style="background-color: #b91c1c; color:white;">Remove All</button>
 </div>
 <div id="tooltip" class="tooltip"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Sortable/1.15.2/Sortable.min.js"></script>
@@ -240,7 +211,7 @@
 
       event.preventDefault();
 
-      dropArea.style.borderColor = '#FFCC00';
+      dropArea.style.borderColor = '#2563eb';
 
     });
 
