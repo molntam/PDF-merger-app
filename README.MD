@@ -1,4 +1,4 @@
-## DHL PDF Merger with Drag & Drop Sorting
+## PDF Merger with Drag & Drop Sorting
 
 A lightweight, client‑side web app to merge multiple PDF files into a single document. Files are handled entirely in your browser—nothing is uploaded—so it’s fast and privacy‑friendly. The UI supports drag‑and‑drop, sortable reordering, quick preview, and a custom output filename.
 
@@ -8,7 +8,7 @@ A lightweight, client‑side web app to merge multiple PDF files into a single d
 - **Reorder by dragging**: Use drag‑and‑drop to change the merge order.
 - **Preview quickly**: Open any selected PDF in a new tab to verify contents.
 - **Remove items**: Remove individual PDFs or clear the entire list.
-- **Custom output name**: Set the merged file name (defaults to "DN Consolidation").
+- **Custom output name**: Set the merged file name (defaults to "Merged PDF").
 - **Local processing only**: Merging happens in the browser via `pdf-lib`; no uploads.
 - **Simple, single‑file app**: All HTML/CSS/JS is in `index.html`.
 
@@ -53,13 +53,11 @@ A lightweight, client‑side web app to merge multiple PDF files into a single d
 - **CDN availability**: The app pulls libraries from CDNs. For offline or restricted environments, vendor the dependencies locally.
 
 ### Customization
-- Replace the logo/link in `index.html` to match your organization.
 - Extract inline CSS/JS into separate files if you prefer a modular structure.
 - Add validation, progress indicators, or error reporting as needed.
 
 ### Acknowledgements
 - Built with [pdf-lib](https://pdf-lib.js.org/) and [SortableJS](https://github.com/SortableJS/Sortable).
-- DHL trademarks and logos are the property of DHL.
 
 ### License
 Specify a license for this repository (e.g., MIT, Apache‑2.0) or add a `LICENSE` file.
